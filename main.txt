@@ -1,0 +1,1 @@
+#set($cmd = $user_input)\n#evaluate($cmd)
